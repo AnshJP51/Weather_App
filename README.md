@@ -2,14 +2,14 @@
 
 ## 🎯 Project Overview
 
-**Weather Now** is a modern, responsive weather application built for **Jamie**, an outdoor enthusiast who loves to plan activities based on the weather.  
+**Weather Now** is a modern, responsive weather application   
 It uses the **Open-Meteo API** to fetch real-time weather details and dynamically updates the background video to match current conditions.
 
 ---
 
 ## 🔗 Live Demo
 
-👉 [**View Live App Here**](https://stackblitz.com/github/MadhavAgrawal06/Weather-Now)  
+👉 [**View Live App Here**](https://weatherreactjp.netlify.app/)  
 
 ---
 
@@ -39,7 +39,7 @@ Here’s how **Weather Now** looks in action 👇
 - **Styling:** Bootstrap 5 + Custom CSS
 - **API:** Open-Meteo Weather API
 - **Language:** JavaScript (ES6+)
-- **Deployment:** StackBlitz / Netlify
+- **Deployment:** Netlify
 
 ---
 
@@ -56,7 +56,7 @@ https://api.open-meteo.com/v1/forecast?latitude=%7Blat%7D&longitude=%7Blon%7D&cu
 
 ## 🧭 User Flow
 
-1. **Jamie opens Weather Now.**  
+1. **User opens Weather Now.**  
 2. **Enters a city name** (e.g., *London* or *Delhi*).  
 3. The app **fetches coordinates** using the **Open-Meteo Geocoding API**.  
 4. Then it **retrieves real-time weather** for that location.  
@@ -84,4 +84,4 @@ You are free to use, modify, and distribute it with attribution.
 
 ---
 
-**Made with ❤️ for Jamie — because every outdoor adventure deserves perfect timing.**
+**Made with ❤️ By Ansh — because every outdoor adventure deserves perfect timing.**
